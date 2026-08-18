@@ -1,0 +1,281 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap");
+
+:root {
+  font-family: "DM Sans", sans-serif;
+  color: #171a36;
+  background: #f7f5ef;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background: #f7f5ef;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+.app {
+  min-height: 100vh;
+  padding: 24px;
+}
+
+.header {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding-bottom: 24px;
+  border-bottom: 1px solid #dfddd6;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  font-size: 18px;
+}
+
+.logo-icon {
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  color: white;
+  background: #30358a;
+  font-size: 24px;
+}
+
+.private-label {
+  color: #777782;
+  font-size: 13px;
+}
+
+.hero {
+  max-width: 1180px;
+  margin: 70px auto 48px;
+}
+
+.eyebrow {
+  color: #30358a;
+  font-family: "Space Mono", monospace;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+}
+
+h1 {
+  margin: 18px 0;
+  font-size: clamp(52px, 8vw, 92px);
+  line-height: 0.95;
+  letter-spacing: -0.08em;
+}
+
+h1 span {
+  color: #30358a;
+}
+
+.hero > p:last-child {
+  max-width: 560px;
+  color: #777782;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+.workspace {
+  max-width: 1180px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 26px;
+}
+
+.panel {
+  padding: 28px;
+  border: 1px solid #e3e1da;
+  border-radius: 24px;
+  background: #fffefa;
+  box-shadow: 0 12px 32px rgba(34, 36, 75, 0.06);
+}
+
+h2 {
+  margin: 0;
+  font-size: 22px;
+}
+
+.description {
+  margin: 8px 0 24px;
+  color: #858590;
+}
+
+.type-buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+  margin-bottom: 26px;
+}
+
+.type-button {
+  border: 1px solid #e3e1da;
+  border-radius: 12px;
+  padding: 14px 8px;
+  background: #f8f6f0;
+  color: #73737e;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.type-button:hover,
+.type-button.active {
+  border-color: #30358a;
+  background: #30358a;
+  color: white;
+}
+
+label {
+  display: block;
+  margin-bottom: 8px;
+  color: #454654;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+textarea {
+  width: 100%;
+  min-height: 130px;
+  resize: vertical;
+  padding: 14px;
+  border: 1px solid #dcdad3;
+  border-radius: 12px;
+  outline: none;
+  background: #faf9f4;
+  color: #171a36;
+}
+
+textarea:focus,
+select:focus {
+  border-color: #30358a;
+  box-shadow: 0 0 0 3px rgba(48, 53, 138, 0.12);
+}
+
+.options {
+  display: flex;
+  gap: 28px;
+  margin-top: 26px;
+}
+
+input[type="color"] {
+  width: 52px;
+  height: 38px;
+  padding: 3px;
+  border: 1px solid #dcdad3;
+  border-radius: 9px;
+  cursor: pointer;
+}
+
+select {
+  min-width: 170px;
+  padding: 10px;
+  border: 1px solid #dcdad3;
+  border-radius: 9px;
+  background: #faf9f4;
+  color: #252638;
+  outline: none;
+}
+
+.preview-panel {
+  min-height: 490px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 26px;
+  background: #eeedf7;
+}
+
+.qr-image {
+  width: min(80%, 420px);
+  aspect-ratio: 1;
+  padding: 20px;
+  border-radius: 18px;
+  background: #fffefa;
+}
+
+.empty-preview {
+  text-align: center;
+  color: #747482;
+}
+
+.empty-icon {
+  display: grid;
+  place-items: center;
+  width: 70px;
+  height: 70px;
+  margin: 0 auto 18px;
+  border: 1px dashed #a6a6b8;
+  border-radius: 18px;
+  color: #30358a;
+  font-size: 34px;
+}
+
+.empty-preview h3 {
+  margin: 0 0 8px;
+  color: #303142;
+}
+
+.empty-preview p {
+  max-width: 260px;
+  margin: 0;
+  line-height: 1.5;
+}
+
+.download-button {
+  border: 0;
+  border-radius: 10px;
+  padding: 13px 24px;
+  background: #30358a;
+  color: white;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.download-button:hover {
+  background: #252967;
+}
+
+.download-button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+@media (max-width: 800px) {
+  .app {
+    padding: 16px;
+  }
+
+  .hero {
+    margin: 48px auto 32px;
+  }
+
+  .workspace {
+    grid-template-columns: 1fr;
+  }
+
+  .type-buttons {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .preview-panel {
+    min-height: 380px;
+  }
+}
